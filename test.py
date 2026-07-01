@@ -8,8 +8,8 @@ original = "My_First_project"
 encrypted = encrypt(original, password, salt)
 print("Encrypted")
 
-decrypt = decrypt(encrypt, password, salt)
+decrypted = decrypt(encrypted, password, salt)
 print("Decrypted")
 
-assert original == decrypt
+assert original == decrypted
 print("Success")
